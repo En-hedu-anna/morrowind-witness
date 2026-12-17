@@ -1,0 +1,15 @@
+# MCP server for Claude Desktop (FastMCP API; 2.x renamed it)
+mcp>=1.9,<2
+
+numpy>=1.24
+pillow>=10.0
+
+# Screen capture (Windows)
+mss>=9.0
+
+# Audio loopback capture (Windows WASAPI)
+PyAudioWPatch>=0.2.12
+
+# Speech-to-text for voiced lines; optional — without it, voiced lines are
+# reported but not transcribed.
+faster-whisper>=1.0
